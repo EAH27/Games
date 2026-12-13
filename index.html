@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ألعاب الخلية</title>
+<meta name="description" content="لعبتا خلية الحروف وخلية الأرقام: مسابقات ثقافية بين فريقين.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ec;--ink:#1b2a20;--muted:#647067;--line:#e5dfcd;--soft:#f4f1e7;--green:#1e7a34;--green2:#14592a;--gold:#c79a2f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,Tahoma,sans-serif;min-height:100vh;display:flex;flex-direction:column;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%231e7a34' stroke-opacity='.07' stroke-width='1.5'/%3E%3C/svg%3E")}
+header{background:var(--green2);border-bottom:3px solid var(--gold);padding:14px 16px;text-align:center}
+header h1{margin:0;font:700 30px/1.2 Amiri,serif;color:#fff}
+header h1 span{color:#efcf78}
+main{flex:1;width:100%;max-width:820px;margin:0 auto;padding:32px 16px 48px}
+main>p{text-align:center;color:var(--muted);font-size:18px;margin:0 0 26px}
+.games{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+a.g{display:block;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 20px 22px;text-align:center;text-decoration:none;color:inherit;position:relative;overflow:hidden;box-shadow:0 1px 2px rgba(30,50,35,.06),0 8px 24px rgba(30,50,35,.07);transition:transform .15s,border-color .15s}
+a.g::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--gold),#e6c56d,var(--gold))}
+a.g:hover{transform:translateY(-3px);border-color:var(--gold)}
+a.g:focus-visible{outline:3px solid #1f3f8c;outline-offset:3px}
+a.g svg{width:72px;display:block;margin:0 auto 10px}
+a.g h2{margin:0;font:700 40px/1.2 Amiri,serif;color:var(--green)}
+a.g h2 span{color:var(--gold)}
+a.g p{margin:6px 0 18px;color:var(--muted)}
+a.g b{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;background:var(--green);color:#fff;font-size:18px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1>ألعاب <span>الخلية</span></h1></header>
+<main>
+  <p>مسابقات ثقافية بين فريقين. اختر اللعبة:</p>
+  <div class="games">
+    <a class="g" href="hroof.html">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,3 91,26.5 91,73.5 50,97 9,73.5 9,26.5" fill="#1e7a34"/><polygon points="50,13 82,31.5 82,68.5 50,87 18,68.5 18,31.5" fill="none" stroke="#c79a2f" stroke-width="3.5"/><text x="50" y="64" text-anchor="middle" font-family="Tajawal" font-weight="800" font-size="42" fill="#fff">ح</text></svg>
+      <h2>خلية <span>الحروف</span></h2>
+      <p>اختر حرفاً، وأجب بكلمة تبدأ به</p>
+      <b>العب الآن</b>
+    </a>
+    <a class="g" href="arqam.html">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,3 91,26.5 91,73.5 50,97 9,73.5 9,26.5" fill="#1e7a34"/><polygon points="50,13 82,31.5 82,68.5 50,87 18,68.5 18,31.5" fill="none" stroke="#c79a2f" stroke-width="3.5"/><text x="50" y="63" text-anchor="middle" font-family="Tajawal" font-weight="800" font-size="36" fill="#fff">26</text></svg>
+      <h2>خلية <span>الأرقام</span></h2>
+      <p>اختر رقماً، وأجب عن سؤال من أي حرف</p>
+      <b>العب الآن</b>
+    </a>
+  </div>
+</main>
+<footer>ألعاب الخلية</footer>
+</body>
+</html>
